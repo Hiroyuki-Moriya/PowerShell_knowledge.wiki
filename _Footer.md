@@ -1,5 +1,7 @@
 [TOP](https://github.com/Hiroyuki-Moriya/PowerShell_knowledge/wiki)  
 ---
+[スクリプトの個別説明は、Readmeを参照](https://github.com/Hiroyuki-Moriya/PowerShell_knowledge/blob/main/[Memo]PowerShell開発ノート.txt)
+---
 ### V1
 * PowerShellの勉強がてら、実際に使えそうなファイル操作スクリプトを作成した  
 * 実践を意識した改修はV2で行う 
