@@ -1,8 +1,8 @@
 [TOP](https://github.com/Hiroyuki-Moriya/PowerShell_knowledge/wiki)  
-[説明](https://github.com/Hiroyuki-Moriya/PowerShell_knowledge/wiki/%E8%AA%AC%E6%98%8E/_edit)  
 ---
 ### V1
-* 日頃使いそうなスクリプトを一通り作成。実践に合わせる改修はV2で行う 
+* PowerShellの勉強がてら、実際に使えそうなファイル操作スクリプトを作成した  
+* 実践を意識した改修はV2で行う 
 ---
 ### V1→V2改修
 * 動作環境パスを固定文字列としていたが環境パスで取得する
